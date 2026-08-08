@@ -32,4 +32,4 @@ While building this project, I practiced:
 - Organizing a frontend project
 - Using Git and GitHub to manage and publish projects
 
-**dThis project is one of my early steps as a developer. I put time and effort into building it and learning from the process. It motivates me to keep improving, exploring new ideas, and creating projects that are more creative, meaningful, and enjoyable to build.**
+**This project is one of my early steps as a developer. I put time and effort into building it and learning from the process. It motivates me to keep improving, exploring new ideas, and creating projects that are more creative, meaningful, and enjoyable to build.**
